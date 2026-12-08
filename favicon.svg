@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a3a31"/><stop offset="1" stop-color="#021612"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe9ff"/><stop offset="1" stop-color="#6fb8e6"/></linearGradient>
+<clipPath id="lf"><path d="M88 214 L250 296 L250 430 L88 348 Z"/></clipPath>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<!-- ground shadow -->
+<ellipse cx="262" cy="430" rx="190" ry="34" fill="#000" opacity=".28"/>
+<!-- roof sign board -->
+<path d="M120 150 L256 82 L256 128 L120 196 Z" fill="#c5f022"/>
+<path d="M120 196 L256 128 L262 131 L126 199 Z" fill="#8fb30c"/>
+<path d="M150 176 L150 205 M226 138 L226 167" stroke="#c5f022" stroke-width="7" stroke-linecap="round"/>
+<!-- top -->
+<path d="M250 132 L424 214 L250 296 L88 214 Z" fill="#3b7df0"/>
+<path d="M250 150 L392 214 L250 280 L118 214 Z" fill="#2e69d4" opacity=".55"/>
+<!-- right side (corrugated) -->
+<path d="M250 296 L424 214 L424 348 L250 430 Z" fill="#1a4fb3"/>
+<g stroke="#123d8d" stroke-width="6" opacity=".9">
+<path d="M276 284 L276 418"/><path d="M302 272 L302 406"/><path d="M328 260 L328 394"/><path d="M354 247 L354 381"/><path d="M380 235 L380 369"/><path d="M404 224 L404 358"/>
+</g>
+<!-- left side = storefront -->
+<path d="M88 214 L250 296 L250 430 L88 348 Z" fill="#2559c4"/>
+<g clip-path="url(#lf)">
+<path d="M98 252 L240 324 L240 420 L98 348 Z" fill="url(#gl)"/>
+<path d="M88 214 L250 296 L250 330 L88 248 Z" fill="#04231e"/>
+<path d="M104 236 L232 301" stroke="#c5f022" stroke-width="9" stroke-linecap="round"/>
+<path d="M146 274 L146 372 M192 297 L192 395" stroke="#1d4fa8" stroke-width="7"/>
+<path d="M112 290 L134 301 L134 330 L112 319 Z" fill="#ffffff" opacity=".55"/>
+</g>
+<path d="M88 214 L250 296 L424 214" fill="none" stroke="#7fb0ff" stroke-width="4" stroke-linejoin="round"/>
+<!-- 3D badge -->
+<circle cx="398" cy="398" r="74" fill="#c5f022"/>
+<circle cx="398" cy="398" r="74" fill="none" stroke="#04231e" stroke-width="8"/>
+<text x="398" y="424" text-anchor="middle" font-family="Kanit, Prompt, Arial, sans-serif" font-weight="800" font-size="76" fill="#04231e">3D</text>
+</svg>
