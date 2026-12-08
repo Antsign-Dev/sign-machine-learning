@@ -1,0 +1,15 @@
+# ห้ามขึ้น GitHub: กุญแจ/รหัส/รายชื่อพนักงาน
+*กุญแจ*
+*_ลับ*
+*PIN*
+*.key
+*.pem
+secrets/
+.env
+# ไฟล์ทดสอบ/ชั่วคราว
+dist/index_test.html
+__pycache__/
+node_modules/
+.DS_Store
+~$*
+.~lock*
